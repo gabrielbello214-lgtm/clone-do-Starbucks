@@ -1,0 +1,157 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#017143;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 100px;
+}
+
+.logo{
+width:60px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:40px;
+font-weight:600;
+}
+
+/* CONTAINER */
+
+.container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:100px;
+}
+
+.text h1{
+color:white;
+font-size:50px;
+}
+
+.text span{
+color:#d4ff00;
+}
+
+.text p{
+color:white;
+margin:20px 0;
+}
+
+button{
+background:#d4ff00;
+border:none;
+padding:10px 30px;
+font-size:16px;
+border-radius:20px;
+cursor:pointer;
+margin:5px;
+}
+
+.image img{
+width:350px;
+}
+
+/* CONTATO */
+
+.contato{
+background:white;
+text-align:center;
+padding:50px;
+}
+
+.botoes-contato button{
+background:#017143;
+color:white;
+}
+/* FOOTER */
+
+.footer{
+background:#ffffff;
+padding:60px 100px;
+text-align:center;
+border-top:1px solid #ddd;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+margin-bottom:50px;
+text-align:left;
+}
+
+.footer-col{
+display:flex;
+flex-direction:column;
+}
+
+.footer-col h3{
+color:#000;
+margin-bottom:10px;
+}
+
+.footer-col a{
+text-decoration:none;
+color:#000;
+margin:5px 0;
+font-size:14px;
+}
+
+.footer-col a:hover{
+color:#017143;
+}
+
+/* LOGO */
+
+.footer-logo{
+color:#017143;
+font-size:40px;
+margin:40px 0;
+}
+
+/* REDES SOCIAIS */
+
+.social{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-bottom:30px;
+}
+
+.social i{
+background:#000;
+color:#fff;
+width:40px;
+height:40px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+cursor:pointer;
+transition:0.3s;
+}
+
+.social i:hover{
+background:#017143;
+}
+
+/* TEXTO FINAL */
+
+.copy{
+color:#000;
+font-size:14px;
+}
